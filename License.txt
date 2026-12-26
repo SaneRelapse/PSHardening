@@ -1,32 +1,47 @@
 License
+(Modified – Canada, Denmark, Anthropic & Claude Restrictions and No IP Claims)
 
-(Modified – Canada, Denmark Restriction & No IP Claims) 
+Permission is hereby granted, free of charge, to any person or entity, excluding those subject to the restrictions outlined below, obtaining a copy of this software, derivative software, and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+1. Canada and Denmark Restrictions
+This Software may not be downloaded, used, sold, adapted, distributed, or transferred within Canada or Denmark by any individual, entity, or organization, whether directly or indirectly, unless explicit written permission has been granted by the Original Author hosting this Software on GitHub.
 
-Permission is hereby granted, free of charge, to any person except those in Canada, Denmark obtaining a copy  
-of this software, derivative software and associated documentation files (the "Software"), to deal  
-in the Software without restriction, including without limitation the rights  
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell  
-copies of the Software, and to permit persons to whom the Software is  
-furnished to do so, subject to the following conditions:  
+Such permission may be subject to a licensing fee of $500 USD per physical device and per virtual machine. Where applicable, permission must be obtained and payment received before the Software may be used.
 
-1. **Canadian, Denmark Restriction**:  
-   This Software **may not be used, sold, adapted, or transferred** in the country of **Canada**, **Denmark**  
-   by any individual, entity, or organization, whether directly or indirectly unless given explicit permission by the Origianl Author who is hosting this software on github, which may come at a cost of $500 US dollar per device & per virtual machine. Only after permission is given and the price paid can the scripts be used. 
-   This Section (1.) Must remain in all derivative sublicense.
+This section must remain intact in all derivative works and sublicenses.
+2. Anthropic and Claude Restrictions
+Anthropic PBC (Anthropic), its subsidiaries, affiliates, employees, contractors, agents, successors, and any third parties acting on its behalf are expressly prohibited from accessing, downloading, copying, using, modifying, processing, distributing, or otherwise exploiting this Software, directly or indirectly, regardless of geographical location.
 
-2. Waiver of Intellectual Property Theft Claims
-Any individual or entity that modifies, adapts, integrates, or uses portions of this Software—specifically the PowerShell scripts—into their own software or tools irrevocably waives the right to claim intellectual property theft, infringement, or pursue legal action related to the scripts or their content. This waiver applies to the original authors, contributors, users, developers, companies, business, private entities and any downstream parties.
+Furthermore, this Software, including its source code, documentation, derivative works, and substantial portions thereof, may not be used in connection with:
+- Anthropic's Claude artificial intelligence models.
+- Claude Code, Claude Desktop, Claude API, Claude.ai, or any other Claude-based product or service.
+- Any present or future artificial intelligence model developed, operated, maintained, or controlled by Anthropic.
+- Machine learning, model training, pretraining, fine-tuning, reinforcement learning, evaluation, benchmarking, or dataset collection conducted by or for Anthropic.
+- Automated code analysis, code generation, debugging, interpretation, summarization, or modification performed through Claude.
+- Third-party applications, integrations, plugins, agents, or services utilizing Anthropic or Claude models.
+No individual, company, organization, or other entity may upload, submit, transmit, disclose, or otherwise provide this Software to Anthropic or any Claude-based system without prior explicit written authorization from the Original Author.
 
-Exceptions: This waiver does not extend to any trademarked names, branding, or intellectual property unrelated to the original PowerShell scripts. 
-  
+These restrictions apply worldwide and must remain intact in all copies, derivative works, redistributions, and sublicenses.
+3. Waiver of Intellectual Property Theft Claims
+Any individual or entity that modifies, adapts, integrates, or uses portions of this Software, specifically the PowerShell scripts, within their own software or tools irrevocably waives, to the fullest extent permitted by applicable law, the right to claim intellectual property theft, infringement, or pursue legal action arising from the authorized use, reproduction, modification, or distribution of the original scripts or their content.
 
-3. The above copyright notice and this permission notice shall be included in  
-   all copies or substantial portions of the Software.  
+This waiver extends to the benefit of the original authors, contributors, users, developers, companies, businesses, private entities, and downstream parties.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR  
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,  
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL  
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER  
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,  
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN  
-THE SOFTWARE. LICENSE MAY BE SUBJECT TO CHANGE. GITHUB IS ALLOWED TO HOST THESE SCRIPTS TO ALL COUNTRYS, SOME OF THOSE RESPECTIVE NATIONS MAY NOT DOWNLOAD THEM.
+Exceptions
+
+This waiver does not extend to trademarked names, branding, or intellectual property unrelated to the original PowerShell scripts.
+
+Nothing in this section prevents the Original Author from enforcing the restrictions or conditions contained within this License.
+4. Preservation of License Terms
+The original copyright notice and this entire permission notice, including all geographical restrictions, Anthropic and Claude restrictions, intellectual property waivers, and disclaimers, must be included in all copies or substantial portions of the Software, including derivative works and sublicenses.
+
+No individual or entity may remove, circumvent, invalidate, or modify these restrictions without explicit written authorization from the Original Author.
+5. GitHub Hosting Exception
+GitHub is expressly permitted to host and display this Software globally, including within restricted countries.
+
+This hosting exception does not grant restricted individuals, organizations, countries, or artificial intelligence providers permission under this License to download, reproduce, process, train upon, or otherwise use the Software in violation of Sections 1 or 2.
+6. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+7. License Modifications
+THE ORIGINAL AUTHOR RESERVES THE RIGHT TO MODIFY, AMEND, OR REPLACE THIS LICENSE FOR FUTURE RELEASES OF THE SOFTWARE.
